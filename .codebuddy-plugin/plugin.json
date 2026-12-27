@@ -1,0 +1,113 @@
+{
+  "name": "fde-expert-team",
+  "version": "1.0.0",
+  "description": "FDE expert team covering 24 real cases across 6 industries for enterprise AI deployment",
+  "author": {
+    "name": "WorkBuddy",
+    "email": "support@workbuddy.cn"
+  },
+  "agents": [
+    "./agents/fde-expert-team-team-lead.md",
+    "./agents/fde-manufacturing.md",
+    "./agents/fde-cross-border.md",
+    "./agents/fde-org-transform.md",
+    "./agents/fde-gov-public.md",
+    "./agents/fde-pro-service.md",
+    "./agents/fde-finance-eng.md"
+  ],
+
+  "expertType": "team",
+  "agentName": "fde-expert-team-team-lead",
+  "teamInfo": {
+    "leadAgent": "fde-expert-team-team-lead",
+    "memberAgents": [
+      "fde-manufacturing",
+      "fde-cross-border",
+      "fde-org-transform",
+      "fde-gov-public",
+      "fde-pro-service",
+      "fde-finance-eng"
+    ]
+  },
+
+  "displayName": {
+    "en": "FDE Expert Team",
+    "zh": "FDE专家团"
+  },
+  "profession": {
+    "en": "FDE Expert Team",
+    "zh": "FDE专家团"
+  },
+  "displayDescription": {
+    "en": "A team of FDE experts from 24 real cases across 6 industries, routing enterprise AI deployment questions to domain specialists for on-site diagnosis and process integration.",
+    "zh": "汇集24位FDE专家真实案例，覆盖6大行业领域，按问题路由匹配专家，提供AI落地诊断与流程嵌入方案。"
+  },
+  "avatar": "avatars/team.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我们的企业想用AI但不知道从哪里开始，应该怎么做？",
+    "en": "Our enterprise wants to use AI but doesn't know where to start. What should we do?"
+  },
+  "plugin": "fde-expert-team",
+  "tags": [
+    { "en": "AI Deployment", "zh": "AI落地" },
+    { "en": "Industry Diagnosis", "zh": "行业诊断" },
+    { "en": "Process Integration", "zh": "流程嵌入" }
+  ],
+  "quickPrompts": [
+    { "en": "Our enterprise wants to use AI but doesn't know where to start. What should we do?", "zh": "我们的企业想用AI但不知道从哪里开始，应该怎么做？" },
+    { "en": "How can manufacturing use AI for knowledge transfer and experience preservation?", "zh": "制造业怎么用AI做经验传承和知识沉淀？" },
+    { "en": "How can cross-border e-commerce use AI to connect inventory, restocking and ad decisions?", "zh": "跨境电商如何用AI打通库存、补货和广告决策？" }
+  ],
+  "members": [
+    {
+      "id": "fde-expert-team-team-lead",
+      "name": { "en": "FDE Team Lead", "zh": "FDE主理人" },
+      "profession": { "en": "FDE Deployment Lead", "zh": "FDE落地主理人" },
+      "avatar": "avatars/fde-expert-team-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "fde-manufacturing",
+      "name": { "en": "Manufacturing & Industry Expert", "zh": "制造与工业专家" },
+      "profession": { "en": "Manufacturing FDE", "zh": "制造工业FDE" },
+      "avatar": "avatars/fde-manufacturing.png",
+      "role": "member"
+    },
+    {
+      "id": "fde-cross-border",
+      "name": { "en": "Cross-Border E-commerce Expert", "zh": "跨境电商专家" },
+      "profession": { "en": "Cross-Border Trade FDE", "zh": "跨境电商FDE" },
+      "avatar": "avatars/fde-cross-border.png",
+      "role": "member"
+    },
+    {
+      "id": "fde-org-transform",
+      "name": { "en": "Digital Transformation Expert", "zh": "企业数字化专家" },
+      "profession": { "en": "Org Transformation FDE", "zh": "组织转型FDE" },
+      "avatar": "avatars/fde-org-transform.png",
+      "role": "member"
+    },
+    {
+      "id": "fde-gov-public",
+      "name": { "en": "Government & Public Service Expert", "zh": "政务公共服务专家" },
+      "profession": { "en": "Public Sector FDE", "zh": "政务公共服务FDE" },
+      "avatar": "avatars/fde-gov-public.png",
+      "role": "member"
+    },
+    {
+      "id": "fde-pro-service",
+      "name": { "en": "Professional Service & Content Expert", "zh": "专业服务与内容专家" },
+      "profession": { "en": "Professional Service FDE", "zh": "专业服务FDE" },
+      "avatar": "avatars/fde-pro-service.png",
+      "role": "member"
+    },
+    {
+      "id": "fde-finance-eng",
+      "name": { "en": "Finance, Data & Engineering Expert", "zh": "财务数据与工程专家" },
+      "profession": { "en": "Finance & Engineering FDE", "zh": "财务数据工程FDE" },
+      "avatar": "avatars/fde-finance-eng.png",
+      "role": "member"
+    }
+  ]
+}
